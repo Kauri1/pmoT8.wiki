@@ -12,3 +12,9 @@
 2. meeskonna organiseerimist;
 3. õppida ise midagi mängu kohta;
 4. projekti koostamist tulevikuks.
+
+## Kes on tiimiliikmed:
+* Kauri Remm - kujundus, LoL as an eSport leht, 
+* Philip Paškov - ideede mõtleja?
+* Mattias Antsov - info otsimine
+
