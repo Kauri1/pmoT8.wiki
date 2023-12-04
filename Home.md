@@ -14,7 +14,7 @@
 4. projekti koostamist tulevikuks.
 
 ## Kes on tiimiliikmed:
-* Kauri Remm - kujundus, LoL as an eSport leht, 
+* Kauri Remm - Kujundus, LoL as an eSport leht, kasutatud allikate leht, vigade parandus.
 * Philip Paškov - Home ja Gameplay lehed Kauri tehtud kujunduse põhjal. JS-ga lehelt otsimine ja tõlkimine. 
 * Mattias Antsov - info otsimine
 
