@@ -15,6 +15,6 @@
 
 ## Kes on tiimiliikmed:
 * Kauri Remm - kujundus, LoL as an eSport leht, 
-* Philip Paškov - ideede mõtleja?
+* Philip Paškov - Home leht
 * Mattias Antsov - info otsimine
 
