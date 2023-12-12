@@ -4,8 +4,7 @@
 1. Tõsta teavet e-spordi maailma kohta;
 2. anda ülevaade Leage of Legends ajaloo kohta;
 3. tutvustada mängu üldiselt;
-4. tutvustada spordi parimaid mängijaid;
-5. tutvustada spordi parimaid tiime.
+4. tutvustada spordi parimaid tiime.
 
 ## Mida me projekti tehes õpime:
 1. HTML, CSS ja JS kasutust;
